@@ -1,3 +1,4 @@
-# canora.bijoux
+# Canora Studio — site publié
 
-Écran de pilotage de Canora (fichiers générés automatiquement depuis le dépôt privé « canora-studio »). Ne pas modifier à la main.
+Contenu généré automatiquement depuis le dépôt privé `canora-studio` (script `outils/publier_site.sh`).
+Adresse : https://canora-bijoux.github.io/
