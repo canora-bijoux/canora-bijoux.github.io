@@ -1,0 +1,16 @@
+CANORA — DÉCLINAISONS FIDÈLES DU LOGO VALIDÉ
+
+Tous les fichiers reprennent exactement l'image choisie comme logo n°2 :
+aucun changement de teinte, aucun remplacement du fond rose poudré,
+aucune modification de typographie et aucun recadrage du logo principal.
+
+Fichiers :
+- Canora_logo_original_selection.png / .jpg / .webp : image originale complète.
+- Canora_avatar_reseaux_1080.png / .jpg : format carré ; l'image originale entière est conservée au centre et le fond est prolongé à partir de sa propre texture.
+- Canora_banniere_site_1800x900.jpg : bannière au ratio 2:1, image complète redimensionnée.
+- Canora_logo_impression_A4.pdf : planche A4 avec l'image sélectionnée complète.
+
+Non inclus volontairement :
+- Pas de favicon monogramme : il faudrait créer un symbole distinct, qui n'a pas encore été validé.
+- Pas de version transparente : elle supprimerait le fond rose poudré que vous souhaitez conserver.
+- Pas de SVG vectoriel : l'image source est un fichier bitmap ; une vectorisation fidèle nécessite une recréation contrôlée du lettrage.
